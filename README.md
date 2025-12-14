@@ -1,5 +1,7 @@
 ESTO ES UN FORK DE: https://github.com/minecraft-linux/mcpelauncher-manifest    
 
+El presente fork corre la version 1.21.130 de mc bedrock...
+
 # mcpelauncher
 
 An unstable unofficial launcher for the Android version of Minecraft: Bedrock Edition on linux and macOS.
